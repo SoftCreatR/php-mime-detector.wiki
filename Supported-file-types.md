@@ -33,6 +33,7 @@ Here's a list of all supported/detected mime types and their corresponding file 
 | [HEIC](https://fileinfo.com/extension/heic) | image/heif-sequence | High Efficiency Image Format | Moving Picture Experts Group | Raster Image Files |
 | [HEIC](https://fileinfo.com/extension/heic) | image/heic | High Efficiency Image Format | Moving Picture Experts Group | Raster Image Files |
 | [HEIC](https://fileinfo.com/extension/heic) | image/heic-sequence | High Efficiency Image Format | Moving Picture Experts Group | Raster Image Files |
+| [HTML](https://fileinfo.com/extension/html) | text/html | Hypertext Markup Language File | N/A | Web Files |
 | [ICO](https://fileinfo.com/extension/ico) | image/x-icon | Icon File | N/A | System Files |
 | [JP2](https://fileinfo.com/extension/jp2) | image/jp2 | JPEG 2000 Core Image File | Joint Photographic Experts Group | Raster Image Files |
 | [JPG](https://fileinfo.com/extension/jpg) | image/jpeg | JPEG Image | Joint Photographic Experts Group | Raster Image Files |
@@ -48,10 +49,9 @@ Here's a list of all supported/detected mime types and their corresponding file 
 | [MOBI](https://fileinfo.com/extension/mobi) | application/x-mobipocket-ebook | Mobipocket eBook | Amazon | eBook Files |
 | [MOV](https://fileinfo.com/extension/mov) | video/quicktime | Apple QuickTime Movie | Apple | Video Files |
 | [MP2](https://fileinfo.com/extension/mp2) | audio/mpeg | Heroes of Might and Magic II Map File | New World Computing | Game Files |
-| [MP2](https://fileinfo.com/extension/mp2) | audio/mpeg | Heroes of Might and Magic II Map File | New World Computing | Game Files |
 | [MP3](https://fileinfo.com/extension/mp3) | audio/mpeg | MP3 Audio File | Moving Picture Experts Group | Audio Files |
-| [MP4](https://fileinfo.com/extension/mp4) | audio/mpeg | MPEG-4 Video File | Moving Picture Experts Group | Video Files |
 | [MP4](https://fileinfo.com/extension/mp4) | video/mp4 | MPEG-4 Video File | Moving Picture Experts Group | Video Files |
+| [MP4](https://fileinfo.com/extension/mp4) | audio/mpeg | MPEG-4 Video File | Moving Picture Experts Group | Video Files |
 | [MPG](https://fileinfo.com/extension/mpg) | video/mpeg | MPEG Video File | N/A | Video Files |
 | [MSI](https://fileinfo.com/extension/msi) | application/x-msi | Windows Installer Package | Microsoft | Misc Files |
 | [MTS](https://fileinfo.com/extension/mts) | video/mp2t | AVCHD Video File | N/A | Video Files |
@@ -73,7 +73,9 @@ Here's a list of all supported/detected mime types and their corresponding file 
 | [PSD](https://fileinfo.com/extension/psd) | image/vnd.adobe.photoshop | Adobe Photoshop Document | Adobe Systems | Raster Image Files |
 | [QCP](https://fileinfo.com/extension/qcp) | audio/qcelp | PureVoice Audio File | QUALCOMM | Audio Files |
 | [RAR](https://fileinfo.com/extension/rar) | application/x-rar-compressed | WinRAR Compressed Archive | Eugene Roshal | Compressed Files |
+| [RDF](https://fileinfo.com/extension/rdf) | application/rdf+xml | Resource Description Framework File | N/A | Settings Files |
 | [RPM](https://fileinfo.com/extension/rpm) | application/x-rpm | Red Hat Package Manager File | Red Hat | Compressed Files |
+| [RSS](https://fileinfo.com/extension/rss) | application/rss+xml | Rich Site Summary | N/A | Web Files |
 | [RTF](https://fileinfo.com/extension/rtf) | application/rtf | Rich Text Format File | Microsoft | Text Files |
 | [SPX](https://fileinfo.com/extension/spx) | audio/ogg | Ogg Vorbis Speex File | Xiph.Org | Audio Files |
 | [SQLITE](https://fileinfo.com/extension/sqlite) | application/x-sqlite3 | SQLite Database File | SQLite | Database Files |
