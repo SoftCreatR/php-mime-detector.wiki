@@ -7,6 +7,7 @@ Here's a list of all supported/detected mime types and their corresponding file 
 | [Z](https://fileinfo.com/extension/z) | application/x-compress | Unix Compressed File | N/A | Compressed Files |
 | [AIF](https://fileinfo.com/extension/aif) | audio/aiff | Audio Interchange File Format | Apple | Audio Files |
 | [AMR](https://fileinfo.com/extension/amr) | audio/amr | Adaptive Multi-Rate Codec File | N/A | Audio Files |
+| [ANI](https://fileinfo.com/extension/ani) | application/x-navi-animation | Windows Animated Cursor | Microsoft | System Files |
 | [APE](https://fileinfo.com/extension/ape) | audio/ape | AVS Plugin Effects File | Nullsoft | Plugin Files |
 | [AR](https://fileinfo.com/extension/ar) | application/x-unix-archive | Midtown Madness Data File | Microsoft | Game Files |
 | [AVI](https://fileinfo.com/extension/avi) | video/vnd.avi | Audio Video Interleave File | Microsoft | Video Files |
