@@ -80,6 +80,7 @@ Here's a list of all supported/detected mime types and their corresponding file 
 | [RTF](https://fileinfo.com/extension/rtf) | application/rtf | Rich Text Format File | Microsoft | Text Files |
 | [SPX](https://fileinfo.com/extension/spx) | audio/ogg | Ogg Vorbis Speex File | Xiph.Org | Audio Files |
 | [SQLITE](https://fileinfo.com/extension/sqlite) | application/x-sqlite3 | SQLite Database File | SQLite | Database Files |
+| [STUDIO3](https://fileinfo.com/extension/studio3) | application/octet-stream | Silhouette Studio Version 3 Document | Silhouette America | Page Layout Files |
 | [SVG](https://fileinfo.com/extension/svg) | image/svg+xml | Scalable Vector Graphics File | Adobe Systems | Vector Image Files |
 | [SWF](https://fileinfo.com/extension/swf) | application/x-shockwave-flash | Shockwave Flash Movie | Adobe Systems | Video Files |
 | [TAR](https://fileinfo.com/extension/tar) | application/x-tar | Consolidated Unix File Archive | Jean-loup Gailly | Data Files |
