@@ -10,6 +10,7 @@ Here's a list of all supported/detected mime types and their corresponding file 
 | [ANI](https://fileinfo.com/extension/ani) | application/x-navi-animation | Windows Animated Cursor | Microsoft | System Files |
 | [APE](https://fileinfo.com/extension/ape) | audio/ape | AVS Plugin Effects File | Nullsoft | Plugin Files |
 | [AR](https://fileinfo.com/extension/ar) | application/x-unix-archive | Midtown Madness Data File | Microsoft | Game Files |
+| [AU](https://fileinfo.com/extension/au) | audio/basic | Audacity Audio File | Audacity | Audio Files |
 | [AVI](https://fileinfo.com/extension/avi) | video/vnd.avi | Audio Video Interleave File | Microsoft | Video Files |
 | [BLEND](https://fileinfo.com/extension/blend) | application/x-blender | Blender 3D Data File | The Blender Foundation | 3D Image Files |
 | [BMP](https://fileinfo.com/extension/bmp) | image/bmp | Bitmap Image File | N/A | Raster Image Files |
@@ -28,11 +29,12 @@ Here's a list of all supported/detected mime types and their corresponding file 
 | [FLAC](https://fileinfo.com/extension/flac) | audio/x-flac | Free Lossless Audio Codec File | Xiph.Org Foundation | Audio Files |
 | [FLIF](https://fileinfo.com/extension/flif) | image/flif | Free Lossless Image Format File | N/A | Raster Image Files |
 | [FLV](https://fileinfo.com/extension/flv) | video/x-flv | Animate Video File | Adobe Systems | Video Files |
+| [G3DREM](https://fileinfo.com/extension/g3drem) | application/octet-stream | N/A | N/A | N/A |
 | [GIF](https://fileinfo.com/extension/gif) | image/gif | Graphical Interchange Format File | CompuServe | Raster Image Files |
 | [GZ](https://fileinfo.com/extension/gz) | application/gzip | Gnu Zipped Archive | The GNU Project | Compressed Files |
+| [HEIC](https://fileinfo.com/extension/heic) | image/heic | High Efficiency Image Format | Moving Picture Experts Group | Raster Image Files |
 | [HEIC](https://fileinfo.com/extension/heic) | image/heif | High Efficiency Image Format | Moving Picture Experts Group | Raster Image Files |
 | [HEIC](https://fileinfo.com/extension/heic) | image/heif-sequence | High Efficiency Image Format | Moving Picture Experts Group | Raster Image Files |
-| [HEIC](https://fileinfo.com/extension/heic) | image/heic | High Efficiency Image Format | Moving Picture Experts Group | Raster Image Files |
 | [HEIC](https://fileinfo.com/extension/heic) | image/heic-sequence | High Efficiency Image Format | Moving Picture Experts Group | Raster Image Files |
 | [HTML](https://fileinfo.com/extension/html) | text/html | Hypertext Markup Language File | N/A | Web Files |
 | [ICO](https://fileinfo.com/extension/ico) | image/x-icon | Icon File | N/A | System Files |
