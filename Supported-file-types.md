@@ -88,6 +88,7 @@ Here's a list of all supported/detected mime types and their corresponding file 
 | [TAR](https://fileinfo.com/extension/tar) | application/x-tar | Consolidated Unix File Archive | Jean-loup Gailly | Data Files |
 | [TIF](https://fileinfo.com/extension/tif) | image/tiff | Tagged Image File | N/A | Raster Image Files |
 | [TTF](https://fileinfo.com/extension/ttf) | font/ttf | TrueType Font | Apple | Font Files |
+| [VSD](https://fileinfo.com/extension/vsd) | application/vnd.visio | Visio Drawing File | Microsoft | Vector Image Files |
 | [WASM](https://fileinfo.com/extension/wasm) | application/wasm | WebAssembly Binary File | W3C | Developer Files |
 | [WAV](https://fileinfo.com/extension/wav) | audio/vnd.wave | WAVE Audio File | Microsoft | Audio Files |
 | [WEBM](https://fileinfo.com/extension/webm) | video/webm | WebM Video File | Google | Video Files |
