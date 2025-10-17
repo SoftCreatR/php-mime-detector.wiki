@@ -1,5 +1,3 @@
-# Supported / Detected Formats
-
 **Legend:**  
 • Some extensions map to **multiple MIME types** (listed with “/” or bullets).  
 • Items marked *(ZIP-based)* are detected via ZIP container inspection (e.g., `[Content_Types].xml`, `mimetype`, or entries).  
