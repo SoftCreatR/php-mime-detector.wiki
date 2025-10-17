@@ -1,103 +1,238 @@
-Here's a list of all supported/detected mime types and their corresponding file extensions.
+# Supported / Detected Formats
 
-| Extension | Mime Type | File Type | Developer | Category |
-| ------------- | ------------- | ------------- | ------------- | ------------- |
-| [3GP](https://fileinfo.com/extension/3gp) | video/3gpp | 3GPP Multimedia File | Third Generation Partnership Project | Video Files |
-| [7Z](https://fileinfo.com/extension/7z) | application/x-7z-compressed | 7-Zip Compressed File | Igor Pavlov | Compressed Files |
-| [Z](https://fileinfo.com/extension/z) | application/x-compress | Unix Compressed File | N/A | Compressed Files |
-| [AIF](https://fileinfo.com/extension/aif) | audio/aiff | Audio Interchange File Format | Apple | Audio Files |
-| [AMR](https://fileinfo.com/extension/amr) | audio/amr | Adaptive Multi-Rate Codec File | N/A | Audio Files |
-| [ANI](https://fileinfo.com/extension/ani) | application/x-navi-animation | Windows Animated Cursor | Microsoft | System Files |
-| [APE](https://fileinfo.com/extension/ape) | audio/ape | AVS Plugin Effects File | Nullsoft | Plugin Files |
-| [AR](https://fileinfo.com/extension/ar) | application/x-unix-archive | Midtown Madness Data File | Microsoft | Game Files |
-| [AU](https://fileinfo.com/extension/au) | audio/basic | Audacity Audio File | Audacity | Audio Files |
-| [AVI](https://fileinfo.com/extension/avi) | video/vnd.avi | Audio Video Interleave File | Microsoft | Video Files |
-| [BLEND](https://fileinfo.com/extension/blend) | application/x-blender | Blender 3D Data File | The Blender Foundation | 3D Image Files |
-| [BMP](https://fileinfo.com/extension/bmp) | image/bmp | Bitmap Image File | N/A | Raster Image Files |
-| [BPG](https://fileinfo.com/extension/bpg) | image/bpg | BPG Image | N/A | Raster Image Files |
-| [BZ2](https://fileinfo.com/extension/bz2) | application/x-bzip2 | Bzip2 Compressed File | Julian Seward | Compressed Files |
-| [CAB](https://fileinfo.com/extension/cab) | application/vnd.ms-cab-compressed | Windows Cabinet File | Microsoft | System Files |
-| [CR2](https://fileinfo.com/extension/cr2) | image/x-canon-cr2 | Canon Raw Image File | Canon | Camera Raw Files |
-| [CRX](https://fileinfo.com/extension/crx) | application/x-google-chrome-extension | Chrome Extension | Google | Plugin Files |
-| [CUR](https://fileinfo.com/extension/cur) | image/x-icon | Windows Cursor | N/A | System Files |
-| [DCM](https://fileinfo.com/extension/dcm) | application/dicom | DICOM Image | NEMA | Raster Image Files |
-| [DEB](https://fileinfo.com/extension/deb) | application/x-deb | Debian Software Package | N/A | Compressed Files |
-| [DMG](https://fileinfo.com/extension/dmg) | application/x-apple-diskimage | Mac OS X Disk Image | Apple | Disk Image Files |
-| [EOT](https://fileinfo.com/extension/eot) | application/vnd.ms-fontobject | Embedded OpenType Font | N/A | Font Files |
-| [EPUB](https://fileinfo.com/extension/epub) | application/epub+zip | Open eBook File | IDPF | eBook Files |
-| [EXE](https://fileinfo.com/extension/exe) | application/x-msdownload | Windows Executable File | Microsoft | Executable Files |
-| [FLAC](https://fileinfo.com/extension/flac) | audio/x-flac | Free Lossless Audio Codec File | Xiph.Org Foundation | Audio Files |
-| [FLIF](https://fileinfo.com/extension/flif) | image/flif | Free Lossless Image Format File | N/A | Raster Image Files |
-| [FLV](https://fileinfo.com/extension/flv) | video/x-flv | Animate Video File | Adobe Systems | Video Files |
-| [G3DREM](https://fileinfo.com/extension/g3drem) | application/octet-stream | N/A | N/A | N/A |
-| [GIF](https://fileinfo.com/extension/gif) | image/gif | Graphical Interchange Format File | CompuServe | Raster Image Files |
-| [GZ](https://fileinfo.com/extension/gz) | application/gzip | Gnu Zipped Archive | The GNU Project | Compressed Files |
-| [HEIC](https://fileinfo.com/extension/heic) | image/heic | High Efficiency Image Format | Moving Picture Experts Group | Raster Image Files |
-| [HEIC](https://fileinfo.com/extension/heic) | image/heif | High Efficiency Image Format | Moving Picture Experts Group | Raster Image Files |
-| [HEIC](https://fileinfo.com/extension/heic) | image/heif-sequence | High Efficiency Image Format | Moving Picture Experts Group | Raster Image Files |
-| [HEIC](https://fileinfo.com/extension/heic) | image/heic-sequence | High Efficiency Image Format | Moving Picture Experts Group | Raster Image Files |
-| [HTML](https://fileinfo.com/extension/html) | text/html | Hypertext Markup Language File | N/A | Web Files |
-| [ICO](https://fileinfo.com/extension/ico) | image/x-icon | Icon File | N/A | System Files |
-| [JP2](https://fileinfo.com/extension/jp2) | image/jp2 | JPEG 2000 Core Image File | Joint Photographic Experts Group | Raster Image Files |
-| [JPG](https://fileinfo.com/extension/jpg) | image/jpeg | JPEG Image | Joint Photographic Experts Group | Raster Image Files |
-| [JPM](https://fileinfo.com/extension/jpm) | image/jpm | N/A | N/A | N/A |
-| [JPX](https://fileinfo.com/extension/jpx) | image/jpx | JPEG 2000 Image File | Joint Photographic Experts Group | Raster Image Files |
-| [JXR](https://fileinfo.com/extension/jxr) | image/vnd.ms-photo | JPEG XR Image | Microsoft | Raster Image Files |
-| [KTX](https://fileinfo.com/extension/ktx) | image/ktx | N/A | N/A | N/A |
-| [LUAC](https://fileinfo.com/extension/luac) | application/x-lua-bytecode | N/A | N/A | N/A |
-| [LZ](https://fileinfo.com/extension/lz) | application/x-lzip | Lzip Compressed File | Lzip | Compressed Files |
-| [MID](https://fileinfo.com/extension/mid) | audio/midi | MIDI File | N/A | Audio Files |
-| [MJ2](https://fileinfo.com/extension/mj2) | image/mj2 | Motion JPEG 2000 Video Clip | N/A | Video Files |
-| [MKV](https://fileinfo.com/extension/mkv) | video/x-matroska | Matroska Video File | Matroska | Video Files |
-| [MOBI](https://fileinfo.com/extension/mobi) | application/x-mobipocket-ebook | Mobipocket eBook | Amazon | eBook Files |
-| [MOV](https://fileinfo.com/extension/mov) | video/quicktime | Apple QuickTime Movie | Apple | Video Files |
-| [MP2](https://fileinfo.com/extension/mp2) | audio/mpeg | Heroes of Might and Magic II Map File | New World Computing | Game Files |
-| [MP3](https://fileinfo.com/extension/mp3) | audio/mpeg | MP3 Audio File | Moving Picture Experts Group | Audio Files |
-| [MP4](https://fileinfo.com/extension/mp4) | video/mp4 | MPEG-4 Video File | Moving Picture Experts Group | Video Files |
-| [MP4](https://fileinfo.com/extension/mp4) | audio/mpeg | MPEG-4 Video File | Moving Picture Experts Group | Video Files |
-| [MPG](https://fileinfo.com/extension/mpg) | video/mpeg | MPEG Video File | N/A | Video Files |
-| [MSI](https://fileinfo.com/extension/msi) | application/x-msi | Windows Installer Package | Microsoft | Misc Files |
-| [MTS](https://fileinfo.com/extension/mts) | video/mp2t | AVCHD Video File | N/A | Video Files |
-| [MXF](https://fileinfo.com/extension/mxf) | application/mxf | Material Exchange Format File | SMPTE | Video Files |
-| [NES](https://fileinfo.com/extension/nes) | application/x-nintendo-nes-rom | Nintendo (NES) ROM File | N/A | Game Files |
-| [ODP](https://fileinfo.com/extension/odp) | application/vnd.oasis.opendocument.presentation | OpenDocument Presentation | Oracle | Data Files |
-| [ODS](https://fileinfo.com/extension/ods) | application/vnd.oasis.opendocument.spreadsheet | OpenDocument Spreadsheet | Oracle | Spreadsheet Files |
-| [ODT](https://fileinfo.com/extension/odt) | application/vnd.oasis.opendocument.text | OpenDocument Text Document | Oracle | Text Files |
-| [OGA](https://fileinfo.com/extension/oga) | audio/ogg | Ogg Vorbis Audio File | Xiph.Org | Audio Files |
-| [OGG](https://fileinfo.com/extension/ogg) | audio/ogg | Ogg Vorbis Audio File | Xiph.Org | Audio Files |
-| [OGM](https://fileinfo.com/extension/ogm) | video/ogg | Ogg Media File | N/A | Video Files |
-| [OGV](https://fileinfo.com/extension/ogv) | video/ogg | Ogg Video File | Xiph.Org | Video Files |
-| [OGX](https://fileinfo.com/extension/ogx) | application/ogg | Ogg Vorbis Multiplexed Media File | Xiph.Org | Video Files |
-| [OPUS](https://fileinfo.com/extension/opus) | audio/opus | Opus Audio File | Xiph.Org | Audio Files |
-| [OTF](https://fileinfo.com/extension/otf) | font/otf | OpenType Font | N/A | Font Files |
-| [PDF](https://fileinfo.com/extension/pdf) | application/pdf | Portable Document Format File | Adobe Systems | Page Layout Files |
-| [PNG](https://fileinfo.com/extension/png) | image/png | Portable Network Graphic | N/A | Raster Image Files |
-| [PS](https://fileinfo.com/extension/ps) | application/postscript | PostScript File | Adobe Systems | Vector Image Files |
-| [PSD](https://fileinfo.com/extension/psd) | image/vnd.adobe.photoshop | Adobe Photoshop Document | Adobe Systems | Raster Image Files |
-| [QCP](https://fileinfo.com/extension/qcp) | audio/qcelp | PureVoice Audio File | QUALCOMM | Audio Files |
-| [RAR](https://fileinfo.com/extension/rar) | application/x-rar-compressed | WinRAR Compressed Archive | Eugene Roshal | Compressed Files |
-| [RDF](https://fileinfo.com/extension/rdf) | application/rdf+xml | Resource Description Framework File | N/A | Settings Files |
-| [RPM](https://fileinfo.com/extension/rpm) | application/x-rpm | Red Hat Package Manager File | Red Hat | Compressed Files |
-| [RSS](https://fileinfo.com/extension/rss) | application/rss+xml | Rich Site Summary | N/A | Web Files |
-| [RTF](https://fileinfo.com/extension/rtf) | application/rtf | Rich Text Format File | Microsoft | Text Files |
-| [SPX](https://fileinfo.com/extension/spx) | audio/ogg | Ogg Vorbis Speex File | Xiph.Org | Audio Files |
-| [SQLITE](https://fileinfo.com/extension/sqlite) | application/x-sqlite3 | SQLite Database File | SQLite | Database Files |
-| [STUDIO3](https://fileinfo.com/extension/studio3) | application/octet-stream | Silhouette Studio Version 3 Document | Silhouette America | Page Layout Files |
-| [SVG](https://fileinfo.com/extension/svg) | image/svg+xml | Scalable Vector Graphics File | Adobe Systems | Vector Image Files |
-| [SWF](https://fileinfo.com/extension/swf) | application/x-shockwave-flash | Shockwave Flash Movie | Adobe Systems | Video Files |
-| [TAR](https://fileinfo.com/extension/tar) | application/x-tar | Consolidated Unix File Archive | Jean-loup Gailly | Data Files |
-| [TIF](https://fileinfo.com/extension/tif) | image/tiff | Tagged Image File | N/A | Raster Image Files |
-| [TTF](https://fileinfo.com/extension/ttf) | font/ttf | TrueType Font | Apple | Font Files |
-| [VSD](https://fileinfo.com/extension/vsd) | application/vnd.visio | Visio Drawing File | Microsoft | Vector Image Files |
-| [WASM](https://fileinfo.com/extension/wasm) | application/wasm | WebAssembly Binary File | W3C | Developer Files |
-| [WAV](https://fileinfo.com/extension/wav) | audio/vnd.wave | WAVE Audio File | Microsoft | Audio Files |
-| [WEBM](https://fileinfo.com/extension/webm) | video/webm | WebM Video File | Google | Video Files |
-| [WEBP](https://fileinfo.com/extension/webp) | image/webp | WebP Image | Google | Raster Image Files |
-| [WMV](https://fileinfo.com/extension/wmv) | video/x-ms-wmv | Windows Media Video File | Microsoft | Video Files |
-| [WOFF](https://fileinfo.com/extension/woff) | font/woff | Web Open Font Format File | WebFonts Working Group | Font Files |
-| [WOFF2](https://fileinfo.com/extension/woff2) | font/woff2 | Web Open Font Format 2.0 File | WebFonts Working Group | Font Files |
-| [WV](https://fileinfo.com/extension/wv) | audio/wavpack | WavPack Audio File | WavPack | Audio Files |
-| [XML](https://fileinfo.com/extension/xml) | application/xml | XML File | N/A | Data Files |
-| [XPI](https://fileinfo.com/extension/xpi) | application/x-xpinstall | Cross-platform Installer Package | Mozilla | Plugin Files |
-| [XZ](https://fileinfo.com/extension/xz) | application/x-xz | XZ Compressed Archive | Tukaani | Compressed Files |
-| [ZIP](https://fileinfo.com/extension/zip) | application/zip | Zipped File | N/A | Compressed Files |
+**Legend:**  
+• Some extensions map to **multiple MIME types** (listed with “/” or bullets).  
+• Items marked *(ZIP-based)* are detected via ZIP container inspection (e.g., `[Content_Types].xml`, `mimetype`, or entries).  
+• Categories align with your detectors: `archive`, `document`, `binary` (executables), `font`, `image`, `media`, `misc`, `text` (XML family), and a dedicated `zip-based` section.
+
+## Archive Types
+
+| Extension | MIME Type | Description |
+|---|---|---|
+| 7z | application/x-7z-compressed | 7-Zip compressed archive |
+| ace | application/x-ace-compressed | ACE archive |
+| ar | application/x-unix-archive | Unix archive (ar) |
+| arj | application/x-arj | ARJ archive |
+| bz2 | application/x-bzip2 | bzip2 compressed data |
+| cab | application/vnd.ms-cab-compressed | Microsoft Cabinet |
+| cpio | application/x-cpio | CPIO archive |
+| deb | application/x-deb | Debian package |
+| dmg | application/x-apple-diskimage | Apple disk image |
+| gz | application/gzip | gzip compressed data |
+| lz | application/x-lzip | Lzip compressed data |
+| lz4 | application/x-lz4 | LZ4 frame |
+| lzh | application/x-lzh-compressed | LHA/LZH archive |
+| rpm | application/x-rpm | RPM package |
+| tar | application/x-tar | tar archive |
+| xz | application/x-xz | XZ compressed data |
+| z | application/x-compress | compress(1) (Z) |
+| zst | application/zstd | Zstandard compressed data |
+| zip | application/zip | ZIP archive *(container; see ZIP-based)* |
+
+## ZIP-based Formats (OOXML, ODF, EPUB, APK, JAR, XPI, 3MF, Visio)
+
+| Extension | MIME Type | Description |
+|---|---|---|
+| epub | application/epub+zip | EPUB eBook *(ZIP-based)* |
+| odt | application/vnd.oasis.opendocument.text | ODT *(ZIP-based)* |
+| ott | application/vnd.oasis.opendocument.text-template | ODT template *(ZIP-based)* |
+| ods | application/vnd.oasis.opendocument.spreadsheet | ODS *(ZIP-based)* |
+| ots | application/vnd.oasis.opendocument.spreadsheet-template | ODS template *(ZIP-based)* |
+| odp | application/vnd.oasis.opendocument.presentation | ODP *(ZIP-based)* |
+| otp | application/vnd.oasis.opendocument.presentation-template | ODP template *(ZIP-based)* |
+| odg | application/vnd.oasis.opendocument.graphics | ODG *(ZIP-based)* |
+| otg | application/vnd.oasis.opendocument.graphics-template | ODG template *(ZIP-based)* |
+| docx | application/vnd.openxmlformats-officedocument.wordprocessingml.document | Word (OOXML) *(ZIP-based)* |
+| docm | application/vnd.ms-word.document.macroenabled.12 | Word macro-enabled *(ZIP-based)* |
+| dotx | application/vnd.openxmlformats-officedocument.wordprocessingml.template | Word template *(ZIP-based)* |
+| dotm | application/vnd.ms-word.template.macroenabled.12 | Word macro template *(ZIP-based)* |
+| pptx | application/vnd.openxmlformats-officedocument.presentationml.presentation | PowerPoint (OOXML) *(ZIP-based)* |
+| pptm | application/vnd.ms-powerpoint.presentation.macroenabled.12 | PPT macro-enabled *(ZIP-based)* |
+| potx | application/vnd.openxmlformats-officedocument.presentationml.template | PPT template *(ZIP-based)* |
+| potm | application/vnd.ms-powerpoint.template.macroenabled.12 | PPT macro template *(ZIP-based)* |
+| ppsx | application/vnd.openxmlformats-officedocument.presentationml.slideshow | PowerPoint slideshow *(ZIP-based)* |
+| ppsm | application/vnd.ms-powerpoint.slideshow.macroenabled.12 | PPT slideshow macro *(ZIP-based)* |
+| xlsx | application/vnd.openxmlformats-officedocument.spreadsheetml.sheet | Excel (OOXML) *(ZIP-based)* |
+| xlsm | application/vnd.ms-excel.sheet.macroenabled.12 | Excel macro-enabled *(ZIP-based)* |
+| xltx | application/vnd.openxmlformats-officedocument.spreadsheetml.template | Excel template *(ZIP-based)* |
+| xltm | application/vnd.ms-excel.template.macroenabled.12 | Excel macro template *(ZIP-based)* |
+| 3mf | model/3mf | 3D Manufacturing Format *(ZIP-based)* |
+| vsdx | application/vnd.visio | Visio Drawing *(ZIP-based)* |
+| vstx | application/vnd.ms-visio.template.main+xml | Visio Template *(ZIP-based)* |
+| apk | application/vnd.android.package-archive | Android package *(ZIP-based)* |
+| jar | application/java-archive | Java archive *(ZIP-based)* |
+| xpi | application/x-xpinstall | Mozilla add-on *(ZIP-based)* |
+
+## Document Types
+
+| Extension | MIME Type | Description |
+|---|---|---|
+| pdf | application/pdf | Portable Document Format |
+| rtf | application/rtf | Rich Text Format |
+| mobi | application/x-mobipocket-ebook | Mobipocket eBook |
+| eps | application/eps | Encapsulated PostScript |
+| ps | application/postscript | PostScript |
+| chm | application/vnd.ms-htmlhelp | Microsoft Compiled HTML Help |
+| msi | application/x-msi | Windows Installer Database |
+| xls | application/vnd.ms-excel | Excel (binary) |
+| vsd | application/vnd.visio | Visio (binary) |
+| indd | application/x-indesign | Adobe InDesign |
+| pst | application/vnd.ms-outlook | Outlook Personal Storage |
+| rdf | application/rdf+xml | RDF XML |
+| rtf | application/rtf | Rich Text Format |
+
+## Executables / Binaries
+
+| Extension | MIME Type | Description |
+|---|---|---|
+| exe | application/x-msdownload | Windows PE executable |
+| elf | application/x-elf | Executable and Linkable Format |
+| macho | application/x-mach-binary | macOS Mach-O executable |
+| class | application/java-vm | Java bytecode |
+| swf | application/x-shockwave-flash | Adobe Flash |
+| wasm | application/wasm | WebAssembly binary |
+| luac | application/x-lua-bytecode | Lua bytecode |
+| nes | application/x-nintendo-nes-rom | NES ROM |
+| crx | application/x-google-chrome-extension | Chrome extension package |
+
+## Font Files (and Cursor/Icon via same detector)
+
+| Extension | MIME Type | Description |
+|---|---|---|
+| ttf | font/ttf | TrueType font |
+| otf | font/otf | OpenType font |
+| ttc | font/collection | TrueType Collection |
+| woff | font/woff | WOFF |
+| woff2 | font/woff2 | WOFF2 |
+| eot | application/vnd.ms-fontobject | Embedded OpenType |
+| ico | image/x-icon | Windows icon |
+| cur | image/x-icon | Windows cursor |
+
+## Image Types
+
+| Extension | MIME Type | Description |
+|---|---|---|
+| jpg | image/jpeg | JPEG |
+| png | image/png | Portable Network Graphic |
+| gif | image/gif | GIF |
+| webp | image/webp | WebP |
+| bmp | image/bmp | Bitmap |
+| psd | image/vnd.adobe.photoshop | Photoshop document |
+| jxr | image/vnd.ms-photo | JPEG XR |
+| jxl | image/jxl | JPEG XL |
+| avif | image/avif | AVIF |
+| heic | image/heic • image/heic-sequence • image/heif • image/heif-sequence | HEIF/HEIC family |
+| icns | image/icns | macOS icon |
+| bpg | image/bpg | Better Portable Graphics |
+| jp2 | image/jp2 | JPEG 2000 image |
+| jpx | image/jpx | JPEG 2000 (JPX) |
+| jpm | image/jpm | JPEG 2000 (JPM) |
+| mj2 | image/mj2 | Motion JPEG 2000 |
+| tif | image/tiff | TIFF |
+| cr2 | image/x-canon-cr2 | Canon RAW (CR2) |
+| cr3 | image/x-canon-cr3 | Canon RAW (CR3) |
+| j2c | image/j2c | JPEG-2000 codestream |
+| ktx | image/ktx | Khronos Texture |
+| dcm | application/dicom | DICOM medical image |
+| orf | image/x-olympus-orf | Olympus RAW |
+| raf | image/x-fujifilm-raf | Fujifilm RAW |
+| rw2 | image/x-panasonic-rw2 | Panasonic RAW |
+| xcf | image/x-xcf | GIMP image |
+
+## Media Types (Audio / Video)
+
+| Extension | MIME Type | Description |
+|---|---|---|
+| 3gp | video/3gpp | 3GPP video |
+| 3g2 | video/3gpp2 | 3GPP2 video |
+| ac3 | audio/vnd.dolby.dd-raw | AC-3 |
+| aif | audio/aiff | AIFF |
+| amr | audio/amr | AMR narrowband |
+| ape | audio/ape | Monkey’s Audio |
+| au | audio/basic | Sun/NeXT AU |
+| avi | video/vnd.avi | AVI |
+| dsf | audio/x-dsf | DSD stream (Sony) |
+| flac | audio/x-flac | FLAC |
+| flv | video/x-flv | Flash video |
+| it | audio/x-it | Impulse Tracker |
+| m4a | audio/mp4 | MPEG-4 Audio (M4A) |
+| m4v | video/x-m4v | MPEG-4 Video (Apple) |
+| mid | audio/midi | MIDI |
+| mkv | video/x-matroska | Matroska |
+| webm | video/webm | WebM (Matroska subset) |
+| mov | video/quicktime | QuickTime |
+| mp2 | audio/mpeg | MPEG-1/2 Layer II |
+| mp3 | audio/mpeg | MP3 |
+| mp4 | video/mp4 • audio/mpeg | MPEG-4 container |
+| mpc | audio/x-musepack | Musepack |
+| mpg | video/mpeg | MPEG Program Stream/Video |
+| mts | video/mp2t | MPEG-TS (AVCHD) |
+| mxf | application/mxf | Material eXchange Format |
+| oga | audio/ogg | Ogg Vorbis (audio) |
+| ogg | audio/ogg | Ogg Vorbis (audio) |
+| ogm | video/ogg | Ogg media |
+| ogv | video/ogg | Ogg video |
+| ogx | application/ogg | Ogg container (generic) |
+| opus | audio/opus | Opus in Ogg |
+| qcp | audio/qcelp | QCELP |
+| rm | application/vnd.rn-realmedia | RealMedia |
+| wav | audio/vnd.wave | WAV (RIFF) |
+| wmv | video/x-ms-wmv | Windows Media Video |
+| voc | audio/x-voc | Creative Voice |
+| s3m | audio/x-s3m | Scream Tracker 3 |
+| xm | audio/x-xm | FastTracker XM |
+
+## Web / Markup / XML Family
+
+| Extension | MIME Type | Description |
+|---|---|---|
+| html | text/html | HTML document |
+| svg | image/svg+xml | Scalable Vector Graphics |
+| xml | application/xml | XML (generic) |
+| rdf | application/rdf+xml | RDF/XML |
+| rss | application/rss+xml | RSS 2.0 feed |
+
+## Data, 3D, CAD & DB
+
+| Extension | MIME Type | Description |
+|---|---|---|
+| sqlite | application/x-sqlite3 | SQLite DB |
+| parquet | application/vnd.apache.parquet | Apache Parquet |
+| pcap | application/vnd.tcpdump.pcap | Packet Capture |
+| icc | application/vnd.iccprofile | ICC color profile |
+| glb | model/gltf-binary | glTF 2.0 binary |
+| fbx | application/x.autodesk.fbx | Autodesk FBX (binary) |
+| arrow | application/vnd.apache.arrow.file | Apache Arrow file |
+| avro | application/avro | Apache Avro |
+| drc | application/vnd.google.draco | Draco 3D mesh |
+| dwg | image/vnd.dwg | AutoCAD DWG (R13+) |
+| shp | application/x-esri-shape | ESRI Shapefile (main) |
+| stl | model/stl | Stereolithography |
+| blend | application/x-blender | Blender scene |
+| g3drem | application/octet-stream | Silhouette/Gerber (vendor-specific marker) |
+| studio3 | application/octet-stream | Silhouette Studio v3 |
+
+## System & Miscellaneous
+
+| Extension | MIME Type | Description |
+|---|---|---|
+| ani | application/x-navi-animation | Animated cursor (RIFF) |
+| alias | application/x.apple.alias | macOS alias |
+| dat | application/x-ft-windows-registry-hive | Windows registry hive |
+| lnk | application/x.ms.shortcut | Windows shortcut |
+| pgp | application/pgp-encrypted | PGP message |
+| reg | application/x-ms-regedit | Windows .reg |
+| ics | text/calendar | iCalendar |
+| vcf | text/vcard | vCard |
+| vtt | text/vtt | WebVTT captions |
+| rm | application/vnd.rn-realmedia | RealMedia container |
+| unicorn | application/unicorn | Custom/proprietary marker |
+
+---
+
+### Notes & Edge Cases
+
+- **HEIC/HEIF family:** Detected via `ftyp` brands (`heic`, `heix`, `hevc`, `hevx`, `mif1`, `msf1`) and sequence variants. Table lists the full set your detector emits: `image/heic`, `image/heic-sequence`, `image/heif`, `image/heif-sequence`.
+- **MP4 vs AAC-in-MP4:** The detector may yield `video/mp4` for ISO BMFF brands and `audio/mpeg` when parsing certain AAC frame signatures in MP4. Both are listed under **mp4** to reflect actual outcomes.
+- **Matroska vs WebM:** Both share EBML; detector checks the DocType to distinguish `mkv` vs `webm`.
+- **ZIP-based disambiguation:** Where `ZipArchive` is available, detection prefers internal `mimetype`/`[Content_Types].xml`; otherwise it falls back to buffer scanning.
